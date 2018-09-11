@@ -8,8 +8,8 @@ raspbian setup.
 2. Enable i2c
 3. Enable ssh (optional but is handy to have direct access)
 
+***
 
-=
 ### Making sure the system is up-to-date.
 $sudo apt-get update & apt-get upgrade
 
