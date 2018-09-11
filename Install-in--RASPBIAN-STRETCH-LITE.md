@@ -11,9 +11,9 @@ raspbian setup.
 ***
 
 ### Making sure the system is up-to-date.
-$sudo apt-get update & apt-get upgrade
+$ sudo apt-get update & apt-get upgrade
 
 ### Install the git tools
-$sudo apt-get install git
+$ sudo apt-get install git
 
 
