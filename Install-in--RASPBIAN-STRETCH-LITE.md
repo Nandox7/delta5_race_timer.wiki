@@ -1,4 +1,4 @@
-Steps to install in RASPBIAN STRETCH LITE.
+### Steps to install in RASPBIAN STRETCH LITE.
 
 Starting after you have a working version of raspian stretch lite.
 There are a few steps required before initiating the DELTA5 instalation that relate to normal
